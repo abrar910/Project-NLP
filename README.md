@@ -2,9 +2,8 @@
 
 **Course:** CSE432 — Natural Language Processing  
 **Course Instructor:** Samia Nawshin, Assistant Professor, Department of Computer Science & Engineering, Daffodil International University  
-**Presenter:** Tabassum Tamim Tosmi (ID: 232-15-973)  
-**Code Reviewers:** MD. PEAL MIA (ID: 232-15-621) & MD Yahia Sarkar MIM (ID: 232-15-481)
-
+**Project Presenters (Project & Results):** Tabassum Tamim Tosmi (ID: 232-15-973), MD. PEAL MIA (ID: 232-15-621), & MD Yahia Sarkar MIM (ID: 232-15-481)  
+**Code Reviewers & Code Presenters:** Mirza Abrar Mahir Akif (ID: 232-15-484) & Arnob Sakhor Biswas (ID: 232-15-767)
 ## Overview
 CacheMind classifies user queries into six intent categories (*Abbreviation, Entity, Description, Human, Location,* and *Numeric*) to support query intent routing across model tiers, paired with LIME token-level explainability and an interactive Gradio interface.
 
